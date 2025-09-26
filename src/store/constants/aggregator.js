@@ -1,0 +1,21 @@
+// Contract
+const PREFIX = 'AGGREGATOR_'
+
+export const SET_AGGREGATOR_CONTRACT = PREFIX + 'SET_AGGREGATOR_CONTRACT'
+export const SET_AGGREGATOR_LOADING = PREFIX + 'SET_LOADING'
+export const SET_AGGREGATOR_ERROR = PREFIX + 'SET_ERROR'
+
+// Price and Swap
+export const SET_BEST_PRICE = PREFIX + 'SET_BEST_PRICE'
+export const SET_SWAP_STATE = PREFIX + 'SET_SWAP_STATE'
+
+// DEX Management
+export const SET_REGISTERED_DEXES = PREFIX + 'SET_REGISTERED_DEXES'
+
+// Swap States
+export const SWAP_STATE = {
+  IDLE: 'IDLE',
+  LOADING: 'LOADING',
+  SUCCESS: 'SUCCESS',
+  ERROR: 'ERROR'
+}

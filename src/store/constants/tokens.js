@@ -1,0 +1,6 @@
+const PREFIX = 'TOKENS_'
+
+export const SET_TOKENS = PREFIX + 'SET_TOKENS'
+export const SET_BALANCES = PREFIX + 'SET_BALANCES'
+export const SET_LOADING = PREFIX + 'SET_LOADING'
+export const SET_ERROR = PREFIX + 'SET_ERROR'

@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "skipLibCheck": true,
+    "typeRoots": [
+      "./node_modules/@types"
+    ],
+    "types": [],
+    "target": "es2020",
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@contracts/*": ["./contracts/*"],
+      "@dex1/contracts/*": ["./dex1/contracts/*"],
+      "@dex2/contracts/*": ["./dex2/contracts/*"]
+    }
+  },
+  "exclude": [
+    "node_modules",
+    "build"
+  ],
+  "include": [
+    "**/*.js",
+    "**/*.ts"
+  ]
+}
